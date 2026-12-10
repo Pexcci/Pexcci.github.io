@@ -1,9 +1,10 @@
-const CACHE_NAME = "zhiqiang-home-v8";
+const CACHE_NAME = "zhiqiang-home-v9";
 const APP_SHELL = [
   "./",
   "./index.html",
   "./styles.css",
-  "./script.js",
+  "./styles.css?v=9",
+  "./script.js?v=9",
   "./resources.json",
   "./manifest.webmanifest",
   "./assets/icon.svg",
