@@ -13,6 +13,14 @@ const decodeHtml = (value) => value
 
 const sleep = (milliseconds) => new Promise((resolve) => setTimeout(resolve, milliseconds));
 
+function hasNoteTitle(value) {
+  if (typeof value !== "string" || !value.trim()) return false;
+  const title = value.trim();
+  const platformTitle = /^(?:rednote(?:\s*\(小红书\))?|小红书)(?:\s*[-–|]\s*(?:global lifestyle hub|你的生活指南|你的生活兴趣社区|标记我的生活))?$/i;
+  const statusTitle = /^(?:你访问的页面不见了|访问频次异常|安全验证|请先登录|登录|Login|Sign in)[。.!！]?$/i;
+  return !platformTitle.test(title) && !statusTitle.test(title);
+}
+
 async function fetchTitle(resource) {
   for (let attempt = 1; attempt <= 3; attempt += 1) {
     try {
@@ -26,7 +34,10 @@ async function fetchTitle(resource) {
       const html = await response.text();
       const rawTitle = html.match(/<title>([\s\S]*?)<\/title>/i)?.[1]?.trim() ?? "";
       const title = decodeHtml(rawTitle).replace(/\s*-\s*小红书\s*$/, "").trim();
-      if (response.ok && title && !title.includes("你访问的页面不见了")) return title;
+      if (response.ok) {
+        const noteId = new URL(response.url).pathname.split("/").filter(Boolean).pop();
+        return noteId === resource.id && hasNoteTitle(title) ? title : resource.title;
+      }
     } catch {
       // Preserve the last known title if the public page is temporarily unavailable.
     }
@@ -37,6 +48,8 @@ async function fetchTitle(resource) {
 
 let changed = false;
 for (const resource of resources) {
+  // Curated titles are authoritative. Only fill missing or known platform titles.
+  if (hasNoteTitle(resource.title)) continue;
   const latestTitle = await fetchTitle(resource);
   if (latestTitle !== resource.title) {
     resource.title = latestTitle;

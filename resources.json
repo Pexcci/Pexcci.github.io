@@ -1,47 +1,154 @@
 [
   {
-    "id": "6a81c0f1000000002202fdb8",
-    "title": "rednote (小红书) - global lifestyle hub",
-    "url": "https://www.xiaohongshu.com/explore/6a81c0f1000000002202fdb8?xsec_token=ABVVDSC_Yxmw98XbPkKU3cT-LxOrxcHC2kDjVQnd2-SQU=&xsec_source=pc_user"
+    "id": "6ae5aa1d000000000e027230",
+    "title": "25秋NPU泛函分析作业(1)",
+    "url": "https://www.xiaohongshu.com/user/profile/6555d2af000000000802c3cc/6ae5aa1d000000000e027230?xsec_token=ABt-x3eRS90ioKcDFOA1gGIkbL607llmW4LfrvQLaX--E=&xsec_source=pc_user",
+    "category": "泛函分析",
+    "summary": "从度量 d 构造有界度量 d/(1+d)，比较两种度量下的收敛性与可分性。",
+    "pageUrl": "notes/functional-analysis-1/"
   },
   {
-    "id": "6a7852f9000000002c006155",
-    "title": "rednote (小红书) - global lifestyle hub",
-    "url": "https://www.xiaohongshu.com/explore/6a7852f9000000002c006155?xsec_token=ABCHBkfo8jTHSUKE0X6fv8lLbWGMFRFav4lQDmKH9yQ_s=&xsec_source=pc_user"
+    "id": "6ae5ab71000000001b01f41f",
+    "title": "25秋NPU泛函分析作业(2)",
+    "url": "https://www.xiaohongshu.com/user/profile/6555d2af000000000802c3cc/6ae5ab71000000001b01f41f?xsec_token=ABt-x3eRS90ioKcDFOA1gGIjZZ95xG7LQlRjgV9gwO5RU=&xsec_source=pc_user",
+    "category": "泛函分析",
+    "summary": "用 ε 网讨论列紧性，证明紧度量空间中严格缩短距离的自映射有唯一不动点。",
+    "pageUrl": "notes/functional-analysis-2/"
   },
   {
-    "id": "6a75d3700000000033035fe3",
-    "title": "rednote (小红书) - global lifestyle hub",
-    "url": "https://www.xiaohongshu.com/explore/6a75d3700000000033035fe3?xsec_token=ABWzwEDPWdgGjqtRFrCiYt2DD2BnlLBh0tCaa26vK7mYs=&xsec_source=pc_user"
+    "id": "6ae5abc4000000001200863a",
+    "title": "25秋NPU泛函分析作业(3)",
+    "url": "https://www.xiaohongshu.com/user/profile/6555d2af000000000802c3cc/6ae5abc4000000001200863a?xsec_token=ABt-x3eRS90ioKcDFOA1gGIkNy9AH1E9kjsAngio595OY=&xsec_source=pc_user",
+    "category": "泛函分析",
+    "summary": "从水平集到原点的距离求有界线性泛函的范数，再讨论 Hahn–Banach 延拓。",
+    "pageUrl": "notes/functional-analysis-3/"
+  },
+  {
+    "id": "6ada0bcd000000002c019140",
+    "title": "数值代数知识梳理",
+    "url": "https://www.xiaohongshu.com/user/profile/6555d2af000000000802c3cc/6ada0bcd000000002c019140?xsec_token=ABFEPViaEFd6y-AM5uMlW8NdGt9mzpKz8Tnbkj_Xx9pPQ=&xsec_source=pc_user",
+    "category": "数值代数",
+    "summary": "一张图梳理矩阵分解、稀疏矩阵存储、Krylov 子空间方法、预条件与误差分析。",
+    "pageUrl": "notes/numerical-algebra-map/"
+  },
+  {
+    "id": "6a9e63a90000000028039859",
+    "title": "数值代数第〇、一、二章作业",
+    "url": "https://www.xiaohongshu.com/user/profile/6555d2af000000000802c3cc/6a9e63a90000000028039859?xsec_token=ABvXak3AhOtQRYXZR0fZeu6OklooKIfAK8za1yzfDltHU=&xsec_source=pc_user",
+    "category": "数值代数",
+    "summary": "以三阶矩阵演示 Givens 旋转与 Householder 反射的 QR 分解，并整理高斯消元、Cholesky 分解和矩阵范数。",
+    "pageUrl": "notes/numerical-algebra-0-2/"
+  },
+  {
+    "id": "6ad0d1700000000012036b0e",
+    "title": "数值代数第3~6章作业",
+    "url": "https://www.xiaohongshu.com/user/profile/6555d2af000000000802c3cc/6ad0d1700000000012036b0e?xsec_token=ABVYTxWjJ_KjRxKw8yIKH2ILHop6YKCelvxz1JXZ7ab2k=&xsec_source=pc_user",
+    "category": "数值代数",
+    "summary": "从最小二乘问题中的 Householder 变换，到共轭梯度法和非对称特征值问题的 QR 迭代。",
+    "pageUrl": "notes/numerical-algebra-3-6/"
+  },
+  {
+    "id": "6a008a63000000003601b354",
+    "title": "数值分析复习导图",
+    "url": "https://www.xiaohongshu.com/user/profile/6555d2af000000000802c3cc/6a008a63000000003601b354?xsec_token=ABiUJtDu9MRlW5ToqwHSKpCZa7EfGrV2p6he9N9VG7AbI=&xsec_source=pc_user",
+    "category": "数值分析",
+    "summary": "用一页手写导图串起函数插值与逼近、数值积分和常微分方程数值解。",
+    "pageUrl": "notes/numerical-analysis-map/"
   },
   {
     "id": "6a2d6a4f000000003502abbe",
-    "title": "rednote (小红书) - global lifestyle hub",
-    "url": "https://www.xiaohongshu.com/explore/6a2d6a4f000000003502abbe?xsec_token=ABk42w9_3qa2Mjbns6UnB2yxhOGpGcN2S3giscQtUhceo=&xsec_source=pc_user"
+    "title": "NPU数值分析期中（2025）",
+    "url": "https://www.xiaohongshu.com/user/profile/6555d2af000000000802c3cc/6a2d6a4f000000003502abbe?xsec_token=ABk42w9_3qa2Mjbns6UnB2y_K24G07e-vKfnld6TONFTM=&xsec_source=pc_user",
+    "category": "数值分析",
+    "summary": "从插值余项和最佳逼近出发，练习 Richardson 外推与两点 Gauss–Legendre 求积。",
+    "pageUrl": "notes/numerical-analysis-midterm-2025/"
   },
   {
     "id": "6a2d68fa000000003503053f",
-    "title": "rednote (小红书) - global lifestyle hub",
-    "url": "https://www.xiaohongshu.com/explore/6a2d68fa000000003503053f?xsec_token=ABk42w9_3qa2Mjbns6UnB2y2A_GQxzQHav5mD6D9Do7UQ=&xsec_source=pc_user"
+    "title": "NPU数值分析期中（2024）",
+    "url": "https://www.xiaohongshu.com/user/profile/6555d2af000000000802c3cc/6a2d68fa000000003503053f?xsec_token=ABk42w9_3qa2Mjbns6UnB2y9d_WnrO6s0Fd_SjgpRWifc=&xsec_source=pc_user",
+    "category": "数值分析",
+    "summary": "结合试题推导误差限、分段插值、Simpson 求积和最小二乘法的法方程。",
+    "pageUrl": "notes/numerical-analysis-midterm-2024/"
   },
   {
     "id": "6a2d63210000000022027649",
-    "title": "rednote (小红书) - global lifestyle hub",
-    "url": "https://www.xiaohongshu.com/explore/6a2d63210000000022027649?xsec_token=ABk42w9_3qa2Mjbns6UnB2y4JY3LomFCDNKmpt_P0rywo=&xsec_source=pc_user"
+    "title": "NPU数值分析期末（2024）",
+    "url": "https://www.xiaohongshu.com/user/profile/6555d2af000000000802c3cc/6a2d63210000000022027649?xsec_token=ABk42w9_3qa2Mjbns6UnB2y_YIfgf6xo47vyNFr0_aHLw=&xsec_source=pc_user",
+    "category": "数值分析",
+    "summary": "比较 Jacobi 与 Gauss–Seidel 迭代，分析线性多步法的稳定性，并用正交变换处理矩阵。",
+    "pageUrl": "notes/numerical-analysis-final-2024/"
   },
   {
     "id": "6a0350f2000000003503a087",
-    "title": "rednote (小红书) - global lifestyle hub",
-    "url": "https://www.xiaohongshu.com/explore/6a0350f2000000003503a087?xsec_token=ABKCleoCKhTRG6PHSp49fuGyp6nQXC6x2Q1Bc5bElRu6U=&xsec_source=pc_user"
-  },
-  {
-    "id": "69d383d60000000023013a4c",
-    "title": "rednote (小红书) - global lifestyle hub",
-    "url": "https://www.xiaohongshu.com/explore/69d383d60000000023013a4c?xsec_token=ABsl5JYBFFWLkAsLMcCXubapgxtsEkmGj_SzWrrrYaVGA=&xsec_source=pc_user"
+    "title": "NPU数值分析期末（2023）",
+    "url": "https://www.xiaohongshu.com/user/profile/6555d2af000000000802c3cc/6a0350f2000000003503a087?xsec_token=ABKCleoCKhTRG6PHSp49fuGzw3AWbBdaAAeGxSGSPF4JY=&xsec_source=pc_user",
+    "category": "数值分析",
+    "summary": "从误差传播和矩阵条件数入手，推导不动点迭代的收敛估计与 Steffensen 加速公式。",
+    "pageUrl": "notes/numerical-analysis-final-2023/"
   },
   {
     "id": "69ce838a000000001b0025ef",
-    "title": "rednote (小红书) - global lifestyle hub",
-    "url": "https://www.xiaohongshu.com/explore/69ce838a000000001b0025ef?xsec_token=ABKqzrdD-iMAwFNTlMuUis1il6ylaIlx0Ips7P5q1yj54=&xsec_source=pc_user"
+    "title": "实变函数第一章作业",
+    "url": "https://www.xiaohongshu.com/user/profile/6555d2af000000000802c3cc/69ce838a000000001b0025ef?xsec_token=ABKqzrdD-iMAwFNTlMuUis1oEy4r_grA2S-BZX_rBlhvQ=&xsec_source=pc_user",
+    "category": "实变函数与数学分析",
+    "summary": "计算集合列的上、下极限，讨论可数集、不可数集以及函数集合的基数。",
+    "pageUrl": "notes/real-analysis-1/"
+  },
+  {
+    "id": "69d383d60000000023013a4c",
+    "title": "实变函数第二章作业",
+    "url": "https://www.xiaohongshu.com/user/profile/6555d2af000000000802c3cc/69d383d60000000023013a4c?xsec_token=ABsl5JYBFFWLkAsLMcCXubag5tq_lRkNABrVsx6oQQJ58=&xsec_source=pc_user",
+    "category": "实变函数与数学分析",
+    "summary": "用邻域与开覆盖讨论集合的性质，整理闭集套的交、有限子覆盖和连续性的等价刻画。",
+    "pageUrl": "notes/real-analysis-2/"
+  },
+  {
+    "id": "6a886bd9000000000b0245da",
+    "title": "Riemann-Lebesgue引理",
+    "url": "https://www.xiaohongshu.com/user/profile/6555d2af000000000802c3cc/6a886bd9000000000b0245da?xsec_token=ABunnh25uxq1H9UN_7VnIUoYmZRWhgUTpYF_X2anByAos=&xsec_source=pc_user",
+    "category": "实变函数与数学分析",
+    "summary": "从周期函数的积分讲起，推导高频振荡相消的极限，并讨论它在 Fourier 系数中的应用。",
+    "pageUrl": "notes/riemann-lebesgue/"
+  },
+  {
+    "id": "6a75d3700000000033035fe3",
+    "title": "ODE中的几个重要概念",
+    "url": "https://www.xiaohongshu.com/user/profile/6555d2af000000000802c3cc/6a75d3700000000033035fe3?xsec_token=ABWzwEDPWdgGjqtRFrCiYt2EV5_QvClw10w19xMHl1jfw=&xsec_source=pc_user",
+    "category": "微分方程",
+    "summary": "用 Clairaut 方程区分通解与奇解，并借助积分曲线、相轨线理解自治系统。",
+    "pageUrl": "notes/ode-concepts/"
+  },
+  {
+    "id": "6a7852f9000000002c006155",
+    "title": "ODE在振动问题中的应用",
+    "url": "https://www.xiaohongshu.com/user/profile/6555d2af000000000802c3cc/6a7852f9000000002c006155?xsec_token=ABCHBkfo8jTHSUKE0X6fv8lCGJucV-oQk93wVd8SBX_z0=&xsec_source=pc_user",
+    "category": "微分方程",
+    "summary": "从弹簧和单摆建立二阶方程，比较自由振动、受迫振动与不同阻尼下的响应。",
+    "pageUrl": "notes/ode-vibrations/"
+  },
+  {
+    "id": "6a81c0f1000000002202fdb8",
+    "title": "PDE中的极值原理",
+    "url": "https://www.xiaohongshu.com/user/profile/6555d2af000000000802c3cc/6a81c0f1000000002202fdb8?xsec_token=ABVVDSC_Yxmw98XbPkKU3cT6Ogo0_sTDTaZ7MF25AoBjQ=&xsec_source=pc_user",
+    "category": "微分方程",
+    "summary": "比较抛物型方程与椭圆型方程的极值原理，整理解何时在边界上取得最大值或最小值。",
+    "pageUrl": "notes/pde-maximum-principles/"
+  },
+  {
+    "id": "6ace2aae00000000180062cb",
+    "title": "抽象代数小测试题（2024）",
+    "url": "https://www.xiaohongshu.com/user/profile/6555d2af000000000802c3cc/6ace2aae00000000180062cb?xsec_token=ABcdi1alFsEJBWUyJwnI-19mACGjchrdEHrtJm7QWL934=&xsec_source=pc_user",
+    "category": "抽象代数",
+    "summary": "三份群论小测涉及元素的阶、置换的奇偶性、商群、群的中心和 Sylow 子群。",
+    "pageUrl": "notes/abstract-algebra-quiz-2024/"
+  },
+  {
+    "id": "6ad9ed610000000024038708",
+    "title": "长征知识问答",
+    "url": "https://www.xiaohongshu.com/user/profile/6555d2af000000000802c3cc/6ad9ed610000000024038708?xsec_token=ABtyVvYtn1s5C_AnaqFeJOSG7A0kbtuXPI9UPBqKWbuXA=&xsec_source=pc_user",
+    "category": "历史",
+    "summary": "图书馆活动中的四道选择题，涉及“长征”一词的出处、长征缘由、出发人数和参加部队。",
+    "pageUrl": "notes/long-march-quiz/"
   }
 ]

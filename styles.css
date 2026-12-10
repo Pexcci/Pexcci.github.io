@@ -298,18 +298,36 @@ a {
   font-size: 14px;
 }
 
-.resource-list {
-  padding: 0 !important;
+.resource-group + .resource-group {
+  margin-top: 26px;
+}
+
+.content .resource-list {
+  padding: 0;
   list-style: none;
 }
 
 .resource-list li {
-  padding: 13px 0;
+  padding: 8px 0;
+  margin: 0;
   border-bottom: 1px solid var(--border);
 }
 
 .resource-list a {
+  color: #286d83;
   font-weight: 600;
+}
+
+.resource-list p {
+  margin: 3px 0 0;
+  font-size: 14px;
+}
+
+.resource-list .resource-original {
+  display: inline-block;
+  margin-left: 0.85em;
+  font-size: 13px;
+  font-weight: 400;
 }
 
 .site-footer {

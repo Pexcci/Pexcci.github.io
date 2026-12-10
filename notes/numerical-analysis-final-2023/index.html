@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NPU数值分析期末（2023） | 张志强</title>
+    <meta name="description" content="从误差传播和矩阵条件数入手，推导不动点迭代的收敛估计与 Steffensen 加速公式。" />
+    <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../../styles.css" />
+    <link rel="stylesheet" href="../reader.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#content">跳到笔记</a>
+    <nav class="note-nav" aria-label="主页导航"><div class="note-shell"><a class="home-link" href="../../">张志强</a><a href="../../#resources">学习资源目录</a></div></nav>
+    <main class="note-shell" id="content">
+      <header class="note-heading">
+        <p class="category">数值分析</p>
+        <h1>NPU数值分析期末（2023）</h1>
+        <div class="note-meta"><time datetime="2026-05-13">2026-05-13</time><a href="https://www.xiaohongshu.com/user/profile/6555d2af000000000802c3cc/6a0350f2000000003503a087?xsec_token=ABKCleoCKhTRG6PHSp49fuGzw3AWbBdaAAeGxSGSPF4JY=&amp;xsec_source=pc_user" target="_blank" rel="noreferrer">小红书原文</a></div>
+      </header>
+      <div class="note-text"><p>从误差传播和矩阵条件数入手，推导不动点迭代的收敛估计与 Steffensen 加速公式。</p></div>
+
+      <details class="page-index"><summary>跳转到指定页（共 13 页）</summary><ol><li><a href="#p1">第 1 页</a></li><li><a href="#p2">第 2 页</a></li><li><a href="#p3">第 3 页</a></li><li><a href="#p4">第 4 页</a></li><li><a href="#p5">第 5 页</a></li><li><a href="#p6">第 6 页</a></li><li><a href="#p7">第 7 页</a></li><li><a href="#p8">第 8 页</a></li><li><a href="#p9">第 9 页</a></li><li><a href="#p10">第 10 页</a></li><li><a href="#p11">第 11 页</a></li><li><a href="#p12">第 12 页</a></li><li><a href="#p13">第 13 页</a></li></ol></details>
+      <figure class="note-page" id="p1">
+        <figcaption><span>原帖第 1 张</span><a href="01.jpg" aria-label="放大原帖第 1 张图片">查看大图</a></figcaption>
+        <a href="01.jpg"><img src="01.jpg" width="1080" height="1528" decoding="async" alt="NPU数值分析期末（2023），原帖第 1 张" /></a>
+      </figure>
+      <figure class="note-page" id="p2">
+        <figcaption><span>原帖第 2 张</span><a href="02.jpg" aria-label="放大原帖第 2 张图片">查看大图</a></figcaption>
+        <a href="02.jpg"><img src="02.jpg" width="1080" height="1528" loading="lazy" decoding="async" alt="NPU数值分析期末（2023），原帖第 2 张" /></a>
+      </figure>
+      <figure class="note-page" id="p3">
+        <figcaption><span>原帖第 3 张</span><a href="03.jpg" aria-label="放大原帖第 3 张图片">查看大图</a></figcaption>
+        <a href="03.jpg"><img src="03.jpg" width="1080" height="1528" loading="lazy" decoding="async" alt="NPU数值分析期末（2023），原帖第 3 张" /></a>
+      </figure>
+      <figure class="note-page" id="p4">
+        <figcaption><span>原帖第 4 张</span><a href="04.jpg" aria-label="放大原帖第 4 张图片">查看大图</a></figcaption>
+        <a href="04.jpg"><img src="04.jpg" width="1080" height="1528" loading="lazy" decoding="async" alt="NPU数值分析期末（2023），原帖第 4 张" /></a>
+      </figure>
+      <figure class="note-page" id="p5">
+        <figcaption><span>原帖第 5 张</span><a href="05.jpg" aria-label="放大原帖第 5 张图片">查看大图</a></figcaption>
+        <a href="05.jpg"><img src="05.jpg" width="1080" height="1528" loading="lazy" decoding="async" alt="NPU数值分析期末（2023），原帖第 5 张" /></a>
+      </figure>
+      <figure class="note-page" id="p6">
+        <figcaption><span>原帖第 6 张</span><a href="06.jpg" aria-label="放大原帖第 6 张图片">查看大图</a></figcaption>
+        <a href="06.jpg"><img src="06.jpg" width="1080" height="1528" loading="lazy" decoding="async" alt="NPU数值分析期末（2023），原帖第 6 张" /></a>
+      </figure>
+      <figure class="note-page" id="p7">
+        <figcaption><span>原帖第 7 张</span><a href="07.jpg" aria-label="放大原帖第 7 张图片">查看大图</a></figcaption>
+        <a href="07.jpg"><img src="07.jpg" width="1080" height="1528" loading="lazy" decoding="async" alt="NPU数值分析期末（2023），原帖第 7 张" /></a>
+      </figure>
+      <figure class="note-page" id="p8">
+        <figcaption><span>原帖第 8 张</span><a href="08.jpg" aria-label="放大原帖第 8 张图片">查看大图</a></figcaption>
+        <a href="08.jpg"><img src="08.jpg" width="1080" height="1528" loading="lazy" decoding="async" alt="NPU数值分析期末（2023），原帖第 8 张" /></a>
+      </figure>
+      <figure class="note-page" id="p9">
+        <figcaption><span>原帖第 9 张</span><a href="09.jpg" aria-label="放大原帖第 9 张图片">查看大图</a></figcaption>
+        <a href="09.jpg"><img src="09.jpg" width="1080" height="1528" loading="lazy" decoding="async" alt="NPU数值分析期末（2023），原帖第 9 张" /></a>
+      </figure>
+      <figure class="note-page" id="p10">
+        <figcaption><span>原帖第 10 张</span><a href="10.jpg" aria-label="放大原帖第 10 张图片">查看大图</a></figcaption>
+        <a href="10.jpg"><img src="10.jpg" width="1080" height="1528" loading="lazy" decoding="async" alt="NPU数值分析期末（2023），原帖第 10 张" /></a>
+      </figure>
+      <figure class="note-page" id="p11">
+        <figcaption><span>原帖第 11 张</span><a href="11.jpg" aria-label="放大原帖第 11 张图片">查看大图</a></figcaption>
+        <a href="11.jpg"><img src="11.jpg" width="1080" height="1528" loading="lazy" decoding="async" alt="NPU数值分析期末（2023），原帖第 11 张" /></a>
+      </figure>
+      <figure class="note-page" id="p12">
+        <figcaption><span>原帖第 12 张</span><a href="12.jpg" aria-label="放大原帖第 12 张图片">查看大图</a></figcaption>
+        <a href="12.jpg"><img src="12.jpg" width="1080" height="1528" loading="lazy" decoding="async" alt="NPU数值分析期末（2023），原帖第 12 张" /></a>
+      </figure>
+      <figure class="note-page" id="p13">
+        <figcaption><span>原帖第 13 张</span><a href="13.jpg" aria-label="放大原帖第 13 张图片">查看大图</a></figcaption>
+        <a href="13.jpg"><img src="13.jpg" width="1080" height="1528" loading="lazy" decoding="async" alt="NPU数值分析期末（2023），原帖第 13 张" /></a>
+      </figure>
+      <a class="return-link" href="../../#resources">返回学习资源目录</a>
+    </main>
+  </body>
+</html>

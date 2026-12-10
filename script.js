@@ -35,9 +35,9 @@
 
   document.querySelector("#year").textContent = new Date().getFullYear();
 
-  const resourceList = document.querySelector(".resource-list");
-  if (resourceList) {
-    fetch(`./resources.json?v=${Date.now()}`, { cache: "no-store" })
+  const catalog = document.querySelector(".resource-groups[data-source]");
+  if (catalog && location.protocol.startsWith("http")) {
+    fetch(catalog.dataset.source, { cache: "no-store" })
       .then((response) => {
         if (!response.ok) throw new Error("Resource data unavailable");
         return response.json();
@@ -45,18 +45,48 @@
       .then((resources) => {
         if (!Array.isArray(resources) || resources.length === 0) return;
         const fragment = document.createDocumentFragment();
+        const lists = new Map();
         resources.forEach((resource) => {
           if (!resource?.title || !resource?.url) return;
+          const category = resource.category || "课程笔记";
+          if (!lists.has(category)) {
+            const group = document.createElement("div");
+            group.className = "resource-group";
+            const heading = document.createElement("h3");
+            heading.textContent = category;
+            const list = document.createElement("ul");
+            list.className = "resource-list";
+            group.append(heading, list);
+            fragment.append(group);
+            lists.set(category, list);
+          }
           const item = document.createElement("li");
           const link = document.createElement("a");
-          link.href = resource.url;
-          link.target = "_blank";
-          link.rel = "noreferrer";
+          link.href = resource.pageUrl || resource.url;
+          if (!resource.pageUrl) {
+            link.target = "_blank";
+            link.rel = "noreferrer";
+          }
           link.textContent = resource.title;
           item.append(link);
-          fragment.append(item);
+          if (resource.pageUrl) {
+            const original = document.createElement("a");
+            original.className = "resource-original";
+            original.href = resource.url;
+            original.target = "_blank";
+            original.rel = "noreferrer";
+            original.textContent = "小红书原文";
+            original.setAttribute("aria-label", `${resource.title}的小红书原文`);
+            item.append(original);
+          }
+          if (resource.summary) {
+            const summary = document.createElement("p");
+            summary.textContent = resource.summary;
+            item.append(summary);
+          }
+          lists.get(category).append(item);
         });
-        if (fragment.childElementCount > 0) resourceList.replaceChildren(fragment);
+        if (fragment.childElementCount > 0) catalog.replaceChildren(fragment);
       })
       .catch(() => {});
   }
