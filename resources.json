@@ -142,13 +142,5 @@
     "category": "抽象代数",
     "summary": "三份群论小测涉及元素的阶、置换的奇偶性、商群、群的中心和 Sylow 子群。",
     "pageUrl": "notes/abstract-algebra-quiz-2024/"
-  },
-  {
-    "id": "6ad9ed610000000024038708",
-    "title": "长征知识问答",
-    "url": "https://www.xiaohongshu.com/user/profile/6555d2af000000000802c3cc/6ad9ed610000000024038708?xsec_token=ABtyVvYtn1s5C_AnaqFeJOSG7A0kbtuXPI9UPBqKWbuXA=&xsec_source=pc_user",
-    "category": "历史",
-    "summary": "图书馆活动中的四道选择题，涉及“长征”一词的出处、长征缘由、出发人数和参加部队。",
-    "pageUrl": "notes/long-march-quiz/"
   }
 ]

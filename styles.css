@@ -318,18 +318,6 @@ a {
   font-weight: 600;
 }
 
-.resource-list p {
-  margin: 3px 0 0;
-  font-size: 14px;
-}
-
-.resource-list .resource-original {
-  display: inline-block;
-  margin-left: 0.85em;
-  font-size: 13px;
-  font-weight: 400;
-}
-
 .site-footer {
   padding: 28px 20px calc(28px + env(safe-area-inset-bottom));
   color: var(--muted);

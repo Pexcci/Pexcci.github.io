@@ -69,21 +69,6 @@
           }
           link.textContent = resource.title;
           item.append(link);
-          if (resource.pageUrl) {
-            const original = document.createElement("a");
-            original.className = "resource-original";
-            original.href = resource.url;
-            original.target = "_blank";
-            original.rel = "noreferrer";
-            original.textContent = "小红书原文";
-            original.setAttribute("aria-label", `${resource.title}的小红书原文`);
-            item.append(original);
-          }
-          if (resource.summary) {
-            const summary = document.createElement("p");
-            summary.textContent = resource.summary;
-            item.append(summary);
-          }
           lists.get(category).append(item);
         });
         if (fragment.childElementCount > 0) catalog.replaceChildren(fragment);
