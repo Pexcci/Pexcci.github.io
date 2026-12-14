@@ -142,5 +142,21 @@
     "category": "抽象代数",
     "summary": "三份群论小测涉及元素的阶、置换的奇偶性、商群、群的中心和 Sylow 子群。",
     "pageUrl": "notes/abstract-algebra-quiz-2024/"
+  },
+  {
+    "id": "6b1cb9f3000000000902f042",
+    "title": "实变函数第三、四章作业",
+    "category": "实变函数与数学分析",
+    "url": "https://www.xiaohongshu.com/user/profile/6555d2af000000000802c3cc/6b1cb9f3000000000902f042?xsec_token=ABPJIceMjYGqFNS4VZw3YbNXPBlsIPj5UdY0ZwDvar39w=&xsec_source=pc_user",
+    "summary": "",
+    "pageUrl": "notes/6b1cb9f3000000000902f042/"
+  },
+  {
+    "id": "6b1cbd56000000001100cac9",
+    "title": "数理统计第2~4章思维导图",
+    "category": "数理统计",
+    "url": "https://www.xiaohongshu.com/user/profile/6555d2af000000000802c3cc/6b1cbd56000000001100cac9?xsec_token=ABPJIceMjYGqFNS4VZw3YbNUKp_YZYz8RVRtPMZ2YCIVo=&xsec_source=pc_user",
+    "summary": "",
+    "pageUrl": "notes/6b1cbd56000000001100cac9/"
   }
 ]
